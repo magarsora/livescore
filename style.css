@@ -1,0 +1,35 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    color: red;
+}
+
+.game {
+    background: #222;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.teams {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.team img {
+    margin-bottom: 10px;
+}
+
+.team h3 {
+    margin: 5px 0;
+}
+
+.vs {
+    font-size: 25px;
+    font-weight: bold;
+}
